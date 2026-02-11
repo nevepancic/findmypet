@@ -1,0 +1,8 @@
+{
+  "name": "Copy of FindMyPet",
+  "description": "A comprehensive lost and found pet reporting platform with AI-assisted breed identification and localized alerts. \n\nBui9ld with stitch exported with google ai studio",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
